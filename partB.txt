@@ -1,0 +1,11 @@
+How does boosting differ from bagging in one paragraph?
+
+The primary difference between bagging and boosting lies in how the ensemble of models is trained and combined: 
+bagging trains multiple models in parallel on independent random subsets of data to reduce variance, while boosting 
+trains models sequentially, with each new model attempting to correct the errors of its predecessor to reduce bias. 
+In bagging (e.g., Random Forest), every model has an equal vote in the final prediction, which helps prevent 
+overfitting. In boosting (e.g., XGBoost or AdaBoost), models are weighted based on their performance, and the 
+algorithm focuses increasingly on "difficult" data points that were misclassified in previous rounds, making it highly 
+accurate but more sensitive to noise and outliers.
+
+reference: https://youtu.be/LsK-xG1cLYA?si=XBSQaU8FJ2cOBQqM

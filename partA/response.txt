@@ -1,0 +1,11 @@
+Deployment Recommendation:
+=========================
+Use Random Forest for automated fraud scoring (AUC: 0.74, Recall: 0.53). The RF model demonstrates superior 
+performance with higher recall and AUC, critical for catching fraudulent claims while maintaining reasonable 
+precision. Its ensemble nature provides robust predictions that can be trusted for initial automated triage of 
+incoming claims.
+
+Use Decision Tree rules for human review explanations and regulatory compliance. The DT model's interpretable 
+structure provides clear fraud indicators that can be easily explained to regulators, claim adjusters, and 
+customers. This transparency satisfies regulatory requirements while the RF model handles high-volume automated 
+screening, creating an optimal balance between performance and explainability.

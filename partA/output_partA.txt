@@ -1,0 +1,25 @@
+Model Performance Comparison:
+==================================================
+           Decision Tree  Random Forest
+Accuracy          0.6844         0.6844
+Precision         0.6337         0.6205
+Recall            0.4846         0.5266
+F1-Score          0.5492         0.5697
+AUC               0.7167         0.7393
+
+Cost-Sensitive Evaluation (FN cost = 10x FP cost):
+=======================================================
+                 Decision Tree  Random Forest
+False Positives     100.000000     115.000000
+False Negatives     184.000000     169.000000
+Total Cost         1940.000000    1805.000000
+Cost per Claim        2.155556       2.005556
+
+Best RF Parameters: {'n_estimators': 50, 'min_samples_split': 10, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 30}
+
+Top 3 Fraud Indicators from Decision Tree:
+=============================================
+1. |--- previous_claims <= 1.05
+2. |   |--- claim_amount <= 0.72
+3. |   |   |--- police_report <= 0.23
+
